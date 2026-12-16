@@ -1,0 +1,11 @@
+query_id,query,category_focus,relevant_doc_ids,notes
+Q01,breast cancer chemotherapy survival,Neoplasms,308;457;212;574;386,"Makalah kemoterapi adjuvan, terapi sistemik, dan angka kesintasan (survival) kanker payudara."
+Q02,coronary artery angioplasty myocardial infarction,Cardiovascular diseases,60;342;489;98;930;537,"Makalah angioplasti koroner (PTCA), oklusi arteri koroner, dan infark miokard akut."
+Q03,helicobacter pylori peptic ulcer gastritis,Digestive system diseases,662;540;633;391;156;752,"Makalah infeksi Helicobacter pylori, gastritis kronis aktif, dan penyakit tukak peptik/duodenum."
+Q04,cerebral infarction ischemic stroke carotid,Nervous system diseases,5;690;517;390;469;917,"Makalah infark serebral, iskemia otak terkait arteri karotis, dan luaran klinis stroke."
+Q05,heart failure left ventricular function digoxin,Cardiovascular diseases,775;270;178;506;399,"Makalah gagal jantung, fungsi ventrikel kiri, terapi digoksin, dan aritmia/aktivitas simpatis."
+Q06,atrial fibrillation anticoagulants stroke prevention,Cardiovascular diseases,424;475;404;526,"Makalah fibrilasi atrium (SPAF), warfarin/antikoagulan, dan pencegahan stroke iskemik."
+Q07,cirrhosis portal hypertension esophageal varices,Digestive system diseases,627;767;26;743;143;732,"Makalah sirosis hati, hipertensi portal, dan pencegahan/penanganan perdarahan varises esofagus."
+Q08,epilepsy seizure antiepileptic therapy,Nervous system diseases,125;940;167;963;498;78,"Makalah epilepsi, luaran kejang, klasifikasi, dan terapi/intoksikasi obat antiepilepsi."
+Q09,sepsis septic shock bacterial infection,General pathological conditions,778;587;196;895;428,"Makalah syok septik, endotoksemia, sepsis, dan infeksi bakteri berat (peritonitis/artritis septik)."
+Q10,rheumatoid arthritis joint inflammation therapy,General pathological conditions,333;854;777;66,"Makalah artritis reumatoid, patogenesis inflamasi sendi, dan komplikasi artikular/ekstra-artikular."

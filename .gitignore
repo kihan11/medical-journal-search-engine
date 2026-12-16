@@ -1,0 +1,6 @@
+ir_medical_journals.sqlite
+medical-abstracts-tc-corpus/
+.ipynb_checkpoints/
+__pycache__/
+data responden.csv
+data_responden.csv
